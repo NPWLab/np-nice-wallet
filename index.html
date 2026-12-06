@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="uk">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>NP_Nice Wallet | Кошельки из натуральной кожи</title>
+<title>NP_Nice Wallet | Гаманці з натуральної шкіри</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 
 :root{
-    --bg:#111111;
-    --card:#1c1c1c;
+    --bg:#0f0f0f;
+    --card:#1b1b1b;
     --gold:#c69b4f;
     --text:#ffffff;
 }
@@ -28,9 +28,9 @@ html{
 }
 
 body{
-    font-family:'Inter',sans-serif;
     background:var(--bg);
     color:var(--text);
+    font-family:'Inter',sans-serif;
     line-height:1.6;
 }
 
@@ -38,7 +38,7 @@ header{
     position:fixed;
     top:0;
     width:100%;
-    z-index:100;
+    z-index:1000;
     background:rgba(0,0,0,0.9);
     backdrop-filter:blur(10px);
     display:flex;
@@ -48,16 +48,16 @@ header{
 }
 
 .logo{
-    color:var(--gold);
     font-size:30px;
+    color:var(--gold);
     font-family:'Playfair Display',serif;
 }
 
 nav a{
-    color:white;
     text-decoration:none;
+    color:white;
     margin-left:25px;
-    transition:.3s;
+    transition:0.3s;
 }
 
 nav a:hover{
@@ -66,16 +66,16 @@ nav a:hover{
 
 .hero{
     height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:20px;
     background:
-    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.75)),
     url("https://images.unsplash.com/photo-1627123424574-724758594e93");
     background-size:cover;
     background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
 }
 
 .hero-content{
@@ -89,19 +89,19 @@ nav a:hover{
 }
 
 .hero p{
-    font-size:18px;
+    font-size:20px;
     margin-bottom:35px;
 }
 
 .btn{
     display:inline-block;
-    padding:16px 36px;
+    padding:15px 35px;
     background:var(--gold);
     color:black;
     text-decoration:none;
     border-radius:8px;
     font-weight:600;
-    transition:.3s;
+    transition:0.3s;
 }
 
 .btn:hover{
@@ -129,11 +129,11 @@ section{
     background:var(--card);
     border-radius:12px;
     overflow:hidden;
-    transition:.3s;
+    transition:0.3s;
 }
 
 .card:hover{
-    transform:translateY(-5px);
+    transform:translateY(-6px);
 }
 
 .card img{
@@ -146,15 +146,11 @@ section{
     padding:20px;
 }
 
-.card h3{
-    margin-bottom:10px;
-}
-
 .price{
     color:var(--gold);
     font-size:24px;
+    font-weight:700;
     margin:15px 0;
-    font-weight:600;
 }
 
 .features{
@@ -171,8 +167,8 @@ section{
 }
 
 .feature h3{
-    margin-bottom:15px;
     color:var(--gold);
+    margin-bottom:15px;
 }
 
 .contacts{
@@ -185,32 +181,28 @@ section{
 
 footer{
     text-align:center;
-    padding:35px;
+    padding:30px;
     border-top:1px solid #333;
 }
 
-.telegram-fixed{
+.telegram-button{
     position:fixed;
     right:20px;
     bottom:20px;
-    background:#0088cc;
-    color:white;
-    text-decoration:none;
     width:65px;
     height:65px;
+    background:#0088cc;
+    color:white;
     border-radius:50%;
+    text-decoration:none;
     display:flex;
     justify-content:center;
     align-items:center;
     font-size:28px;
-    box-shadow:0 5px 15px rgba(0,0,0,.3);
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
 }
 
 @media(max-width:768px){
-
-.hero h1{
-    font-size:42px;
-}
 
 header{
     flex-direction:column;
@@ -218,6 +210,18 @@ header{
 
 nav{
     margin-top:10px;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.section-title{
+    font-size:34px;
 }
 
 }
@@ -234,8 +238,8 @@ NP_Nice Wallet
 
 <nav>
 <a href="#catalog">Каталог</a>
-<a href="#about">О бренде</a>
-<a href="#contacts">Контакты</a>
+<a href="#about">Про бренд</a>
+<a href="#contacts">Контакти</a>
 </nav>
 
 </header>
@@ -245,16 +249,16 @@ NP_Nice Wallet
 <div class="hero-content">
 
 <h1>
-Кошельки из натуральной кожи
+Гаманці та портмоне з натуральної шкіри
 </h1>
 
 <p>
-Стильные кошельки и портмоне ручной работы.
-Натуральная кожа, качественная прошивка и премиальный внешний вид.
+Ручна робота, натуральна шкіра та преміальна якість.
+Створюємо аксесуари, які служать роками та підкреслюють ваш стиль.
 </p>
 
 <a href="https://t.me/YOUR_TELEGRAM" class="btn" target="_blank">
-Заказать через Telegram
+Замовити через Telegram
 </a>
 
 </div>
@@ -264,42 +268,69 @@ NP_Nice Wallet
 <section id="catalog">
 
 <h2 class="section-title">
-Популярные модели
+Популярні моделі
 </h2>
 
 <div class="products-grid">
 
 <div class="card">
+
 <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa">
+
 <div class="card-content">
+
 <h3>Classic Wallet</h3>
-<div class="price">1490 грн</div>
-<a href="https://t.me/YOUR_TELEGRAM" class="btn" target="_blank">
-Заказать
-</a>
+
+<div class="price">
+1490 грн
 </div>
+
+<a href="https://t.me/YOUR_TELEGRAM" class="btn" target="_blank">
+Замовити
+</a>
+
+</div>
+
 </div>
 
 <div class="card">
+
 <img src="https://images.unsplash.com/photo-1627123424574-724758594e93">
+
 <div class="card-content">
+
 <h3>Mini Wallet</h3>
-<div class="price">1190 грн</div>
-<a href="https://t.me/YOUR_TELEGRAM" class="btn" target="_blank">
-Заказать
-</a>
+
+<div class="price">
+1190 грн
 </div>
+
+<a href="https://t.me/YOUR_TELEGRAM" class="btn" target="_blank">
+Замовити
+</a>
+
+</div>
+
 </div>
 
 <div class="card">
+
 <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49">
+
 <div class="card-content">
+
 <h3>Business Wallet</h3>
-<div class="price">1690 грн</div>
-<a href="https://t.me/YOUR_TELEGRAM" class="btn" target="_blank">
-Заказать
-</a>
+
+<div class="price">
+1690 грн
 </div>
+
+<a href="https://t.me/YOUR_TELEGRAM" class="btn" target="_blank">
+Замовити
+</a>
+
+</div>
+
 </div>
 
 </div>
@@ -309,29 +340,29 @@ NP_Nice Wallet
 <section id="about">
 
 <h2 class="section-title">
-Почему выбирают NP_Nice Wallet
+Чому обирають NP_Nice Wallet
 </h2>
 
 <div class="features">
 
 <div class="feature">
-<h3>Натуральная кожа</h3>
+<h3>Натуральна шкіра</h3>
 <p>
-Только качественная кожа для долговечной службы изделия.
+Використовуємо якісну шкіру з красивою текстурою та високою зносостійкістю.
 </p>
 </div>
 
 <div class="feature">
-<h3>Ручная работа</h3>
+<h3>Ручна робота</h3>
 <p>
-Каждый кошелек создается с вниманием к каждой детали.
+Кожен виріб створюється вручну з увагою до кожної деталі.
 </p>
 </div>
 
 <div class="feature">
-<h3>Доставка по Украине</h3>
+<h3>Доставка по Україні</h3>
 <p>
-Отправка Новой Почтой в любой город Украины.
+Надійна доставка Новою Поштою в будь-який населений пункт України.
 </p>
 </div>
 
@@ -342,27 +373,23 @@ NP_Nice Wallet
 <section id="contacts">
 
 <h2 class="section-title">
-Контакты
+Контакти
 </h2>
 
 <div class="contacts">
 
-<p>
-📍 Киев, Украина
-</p>
+<p>📍 Київ, Україна</p>
+
+<p>📞 +380759728022</p>
 
 <p>
-📞 +380759728022
-</p>
-
-<p>
-Все вопросы и заказы принимаются через Telegram
+Замовлення та консультації через Telegram
 </p>
 
 <br>
 
 <a href="https://t.me/YOUR_TELEGRAM" class="btn" target="_blank">
-Написать в Telegram
+Написати у Telegram
 </a>
 
 </div>
@@ -370,11 +397,11 @@ NP_Nice Wallet
 </section>
 
 <footer>
-© 2026 NP_Nice Wallet. Все права защищены.
+© 2026 NP_Nice Wallet. Всі права захищені.
 </footer>
 
 <a href="https://t.me/YOUR_TELEGRAM"
-class="telegram-fixed"
+class="telegram-button"
 target="_blank">
 ✈
 </a>
