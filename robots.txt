@@ -1,4 +1,4 @@
-**er-agent: *
+User-agent: *
 Allow: /
 
-Sitemap:**ttps://npwlab.github.io/np-n**e-wallet/sitemap.xml
+Sitemap: https://npwlab.github.io/np-nice-wallet/sitemap.xml
