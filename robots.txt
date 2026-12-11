@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://npwlab.github.io/np-nice-wallet/sitemap.xml
